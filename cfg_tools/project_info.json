@@ -1,0 +1,248 @@
+{
+    "$schema": "https://mcuxpresso.nxp.com/staticdata/mcux/schema/project_info/project_info_schema_3.0.json",
+    "projects": [
+        {
+            "projectRootPath": "/Users/alexa/RSI/lcd_can",
+            "name": "lcd_can",
+            "device_package": "MCXN947VDF",
+            "board": "frdmmcxn947",
+            "source_generated_cmake_file_path": "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/cfg_tools_generated.cmake",
+            "component_edit_prj_file_path": "/Users/alexa/RSI/lcd_can/prj.conf",
+            "component_id_map_path": "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/tool_data/misc/component_id_map.yml",
+            "core": "cm33_core0",
+            "outputPath": "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0",
+            "includes": [
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/uart",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/common",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/debug_console_lite",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/assert",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/gpio",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/m-profile",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/led_blinky",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers",
+                "/Users/alexa/RSI/lcd_can/lcd",
+                "/Users/alexa/RSI/lcd_can/led_blinky",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/inputmux",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/pwm",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/flexcan",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm/lpuart",
+                "/Users/alexa/RSI/lcd_can",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/port",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/mcx_spc",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/frdmmcxn947",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/utilities",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/cm33_core0",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/str"
+            ],
+            "files": [
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/frdmmcxn947/clock_config.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_MAILBOX.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_POWERQUAD.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_DM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/uart/fsl_adapter_uart.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_UTICK.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USBDCD.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_MRT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CAN.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_inputmux_connections.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_FREQME.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_I3C.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_OTPC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/uart/fsl_adapter_lpuart.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USB.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_DIGTMP.h",
+                "/Users/alexa/RSI/lcd_can/led_blinky/peripherals.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_QDC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_ADC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USBHSDCD.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/gpio/fsl_gpio.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/common/fsl_common.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/assert/fsl_assert.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/str/fsl_str.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USBPHY.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_TRDC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_reset.c",
+                "/Users/alexa/RSI/lcd_can/main.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/cmsis_version.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_AHBSC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_INTM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_I2S.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/frdmmcxn947/board.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/fsl_device_registers.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/led_blinky/pin_mux.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PDM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPDAC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_VBAT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/tz_context.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/cm33_core0/app.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/misc_utilities/fsl_sbrk.c",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/cm33_core0/hardware_init.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CACHE64_CTRL.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PKC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/system_MCXN947_cm33_core0.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_FLEXIO.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_OPAMP.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CACHE64_POLSEL.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PORT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_DMA.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/flexcan/fsl_flexcan.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/inputmux/fsl_inputmux.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_EIM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_FMUTEST.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_GPIO.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_WWDT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPTMR.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CMC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SMARTDMA.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_ENET.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/pwm/fsl_pwm.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_INPUTMUX.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/mcx_spc/fsl_spc.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPCMP.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_TSI.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_WUU.h",
+                "/Users/alexa/RSI/lcd_can/lcd/lcd.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/MCXN947_cm33_core0.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_GDET.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SCG.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/frdmmcxn947/board.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/m-profile/armv8m_mpu.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USBNC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_NPX.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/cmsis_compiler.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/common/fsl_common_arm.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_OSTIMER.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/MCXN947_cm33_core0_features.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/cmsis_gcc.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/MCXN947_cm33_core0_COMMON.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_FMU.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CRC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SYSPM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CDOG.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/assert/fsl_assert.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/debug_console_lite/fsl_debug_console.c",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/frdmmcxn947/clock_config.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_RTC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_clock.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/inputmux/fsl_inputmux.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_reset.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_S50.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PUF.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/str/fsl_str.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SEMA42.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_FLEXSPI.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LP_FLEXCOMM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_EWM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/arch/arm/CMSIS/Core/Include/core_cm33.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_clock.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_HPDAC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm/fsl_lpflexcomm.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/mcx_spc/fsl_spc.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_EVTG.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PWM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/port/fsl_port.h",
+                "/Users/alexa/RSI/lcd_can/led_blinky/peripherals.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm/fsl_lpflexcomm.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PLU.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_VREF.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/pwm/fsl_pwm.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USDHC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_PINT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_BSP32.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/common/fsl_common.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/common/fsl_common_arm.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/debug_console_lite/fsl_debug_console.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_ERM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SPC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SYSCON.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/MCXN947/system_MCXN947_cm33_core0.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPUART.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPSPI.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_EMVSIM.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/gpio/fsl_gpio.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_CTIMER.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/utilities/fsl_debug_console_conf.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/components/misc_utilities/fsl_syscall_stub.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_ITRC.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_LPI2C.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm/lpuart/fsl_lpuart.h",
+                "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/led_blinky/pin_mux.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/flexcan/fsl_flexcan.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SCT.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/drivers/lpflexcomm/lpuart/fsl_lpuart.c",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_USBHS.h",
+                "/Users/alexa/RSI/frdm_mcxn947/mcuxsdk/devices/MCX/MCXN/periph/PERI_SINC.h"
+            ],
+            "components": [
+                {
+                    "kconfig_id": "driver.clock"
+                },
+                {
+                    "kconfig_id": "driver.inputmux_connections"
+                },
+                {
+                    "kconfig_id": "driver.reset"
+                },
+                {
+                    "kconfig_id": "CMSIS_Include_core_cm"
+                },
+                {
+                    "kconfig_id": "device.CMSIS"
+                },
+                {
+                    "kconfig_id": "device.system"
+                },
+                {
+                    "kconfig_id": "device.startup"
+                },
+                {
+                    "kconfig_id": "driver.common"
+                },
+                {
+                    "kconfig_id": "driver.flexcan"
+                },
+                {
+                    "kconfig_id": "driver.gpio"
+                },
+                {
+                    "kconfig_id": "driver.inputmux"
+                },
+                {
+                    "kconfig_id": "driver.lpflexcomm"
+                },
+                {
+                    "kconfig_id": "driver.lpflexcomm_lpuart"
+                },
+                {
+                    "kconfig_id": "driver.mcx_spc"
+                },
+                {
+                    "kconfig_id": "driver.port"
+                },
+                {
+                    "kconfig_id": "driver.pwm"
+                },
+                {
+                    "kconfig_id": "utility.assert_lite"
+                },
+                {
+                    "kconfig_id": "utilities.misc_utilities"
+                },
+                {
+                    "kconfig_id": "utility.str"
+                },
+                {
+                    "kconfig_id": "utility.debug_console_lite"
+                },
+                {
+                    "kconfig_id": "component.lpuart_adapter"
+                }
+            ]
+        }
+    ]
+}

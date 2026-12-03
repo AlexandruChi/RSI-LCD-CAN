@@ -1,0 +1,17 @@
+{
+  "projects": [{
+    "core": "cm33_core0",
+    "addComponents": [],
+    "device_package": "MCXN947VDF",
+    "addIncludes": [],
+    "projectBoardFolder": "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0",
+    "source_generated_cmake_file_path": "/Users/alexa/RSI/lcd_can/frdmmcxn947_cm33_core0/cfg_tools_generated.cmake",
+    "addFiles": [],
+    "name": "lcd_can",
+    "removeFiles": [],
+    "projectRootPath": "/Users/alexa/RSI/lcd_can",
+    "component_edit_prj_file_path": "/Users/alexa/RSI/lcd_can/prj.conf",
+    "board": "frdmmcxn947"
+  }],
+  "$schema": "https://mcuxpresso.nxp.com/staticdata/mcux/schema/cfg_require/cfg_require_schema_1.0.json"
+}
